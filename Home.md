@@ -30,7 +30,7 @@ Multi-client, real-time chat application based on web-sockets connections that a
 
 ## Run the project (requires running Postgres server):
 
-- clone the GitHub repo and cd into chatapp-socketio folder (twice)
+- clone the GitHub repo and cd into chatapp-socketio and then into chatapp-socketio-app
 - run npm install
 - cd into the server:
    - run npm install
